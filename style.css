@@ -1,0 +1,64 @@
+body {
+    background-color: rgb(128, 39, 39);
+}
+
+.venha {
+    color:aliceblue;
+    padding-top: 100px;
+}
+
+.button {
+    color:rgb(253, 73, 2);
+    border-radius: 10px;
+    border-color: blueviolet;
+    box-shadow: 5px 5px 4px;
+}
+
+.ori {
+    color:blue
+}
+
+.alicia {
+    color:aqua
+}
+
+.enderes {
+    color:blue
+}
+
+.viela {
+    color:aqua
+}
+
+.paga {
+    color:blue
+}
+
+.aceitamos {
+    color:aqua
+}
+
+.cardapio {
+    background-color: rgb(115, 183, 241);
+}
+
+.image {
+    height: 90px;
+    width: 100px;
+    padding-top: 20px;
+}
+
+.imagems {
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+
+.insta {
+    border-radius: 10px;
+    width: 70px;
+    height: px;
+    box-shadow: 5px 5px 5px;
+    color: blueviolet;
+    
+}
