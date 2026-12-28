@@ -1,7 +1,7 @@
 
 @font-face {
     font-family: natal;
-    src: url(Snow\ Bubbles\ PERSONAL\ USE\ ONLY!.ttf);
+    src: url(natal.ttf);
 }
 
 
@@ -22,6 +22,7 @@ body {
     border-radius: 10px;
     border-color: blueviolet;
     box-shadow: 5px 5px 4px;
+    font-size: 40px;
 }
 
 .ori {
@@ -66,9 +67,11 @@ body {
 
 .insta {
     border-radius: 10px;
-    width: 70px;
+    width: px;
     height: px;
     box-shadow: 5px 5px 5px;
     color: blueviolet;
-    
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
 }
