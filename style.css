@@ -1,10 +1,20 @@
+
+@font-face {
+    font-family: natal;
+    src: url(Snow\ Bubbles\ PERSONAL\ USE\ ONLY!.ttf);
+}
+
+
+
 body {
     background-color: rgb(128, 39, 39);
 }
 
 .venha {
-    color:aliceblue;
+    color:rgb(54, 5, 5);
     padding-top: 100px;
+    font-family: natal;
+    font-size: 70px;
 }
 
 .button {
