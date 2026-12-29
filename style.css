@@ -1,77 +1,133 @@
-
-@font-face {
-    font-family: natal;
-    src: url(natal.ttf);
-}
-
-
-
-body {
-    background-color: rgb(128, 39, 39);
+.index {
+    background-image: url(massinhastore.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
 }
 
 .venha {
-    color:rgb(54, 5, 5);
-    padding-top: 100px;
-    font-family: natal;
-    font-size: 70px;
+    text-align: center;
+    padding-top: 70px;
+    color: blueviolet;
 }
 
-.button {
-    color:rgb(253, 73, 2);
+.buttons {
     border-radius: 10px;
-    border-color: blueviolet;
-    box-shadow: 5px 5px 4px;
-    font-size: 40px;
+    color: blueviolet;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    font-size: 15px;
 }
 
-.ori {
-    color:blue
+.inicio {
+    border-radius: 10px;
+    color: rgb(112, 27, 250);
+    box-shadow: 5px 5px 5px;
+    width: px;
+    font-size: 19px;
 }
 
-.alicia {
-    color:aqua
+.CARDAPIO {
+    border-radius: 10px;
+    color: rgb(112, 27, 250);
+    box-shadow: 5px 5px 5px;
+    width: px;
+    height: px;
+    font-size: 19px;
 }
 
-.enderes {
-    color:blue
+.SOBRE {
+    border-radius: 10px;
+    color: rgb(112, 27, 250);
+    box-shadow: 5px 5px 5px;
+    font-size: 19px;
 }
 
-.viela {
-    color:aqua
+.massinhas {
+    color:aqua;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
 }
 
-.paga {
-    color:blue
-}
-
-.aceitamos {
-    color:aqua
+.mbe {
+    color:blue;
+    text-align: center;
 }
 
 .cardapio {
-    background-color: rgb(115, 183, 241);
-}
-
-.image {
-    height: 90px;
-    width: 100px;
-    padding-top: 20px;
-}
-
-.imagems {
-    align-items: center;
+    background-image: url(cardapio.png);
+    width: 100%;
     display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.imgcardapio {
+    width: 50px;
     gap: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.pequena {
+    width: 100px;
+    border-radius: 10px;
+}
+
+.media {
+    width: 100px;
+    border-radius: 10px;
+}
+
+.grande {
+    width: 100px;
+    border-radius: 10px;
+}
+.instagram {
+    margin-top: 15px;
+    border-radius: 10px;
+    color: blueviolet;
+    display: flex;
+    justify-content: center;
+}
+
+.sobrepag3 {
+    background-color: aqua;
 }
 
 .insta {
     border-radius: 10px;
-    width: px;
-    height: px;
-    box-shadow: 5px 5px 5px;
+    border-color: aqua;
     color: blueviolet;
+    display: block;
+    margin: auto;
+}
+
+.buttonsss {
     display: flex;
     justify-content: center;
-    font-size: 30px;
+    align-items: center;
+    gap: 15px;
+
+    position: absolute;
+    top: 20px;
+}
+
+.buttonssss {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    position: absolute;
+    top: 20px;
+    left: 0;
+    width: 100%;
 }
