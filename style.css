@@ -1,133 +1,163 @@
-.index {
-    background-image: url(massinhastore.png);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    min-height: 100vh;
+body {
     margin: 0;
+    min-height: 100vh;
+    background:
+    radial-gradient(
+        circle at top left,
+        #6116a7,
+        transparent 65%
+    ),
+    linear-gradient(
+        135deg,
+        #08000f,
+        #210044,
+        #08000f
+    );
 }
 
-.venha {
+.texto {
     text-align: center;
-    padding-top: 70px;
-    color: blueviolet;
+    padding-top: 50px;
+    color: aqua;
+    border-bottom: 2px solid#362347;
 }
 
-.buttons {
-    border-radius: 10px;
-    color: blueviolet;
-    justify-content: center;
-    display: flex;
-    flex-direction: row;
-    gap: 20px;
-    font-size: 15px;
+.image1 {
+    width: 135px;
 }
 
-.inicio {
-    border-radius: 10px;
-    color: rgb(112, 27, 250);
-    box-shadow: 5px 5px 5px;
-    width: px;
-    font-size: 19px;
-}
-
-.CARDAPIO {
-    border-radius: 10px;
-    color: rgb(112, 27, 250);
-    box-shadow: 5px 5px 5px;
-    width: px;
-    height: px;
-    font-size: 19px;
-}
-
-.SOBRE {
-    border-radius: 10px;
-    color: rgb(112, 27, 250);
-    box-shadow: 5px 5px 5px;
-    font-size: 19px;
-}
-
-.massinhas {
-    color:aqua;
+.buttons1 {
+    display: block;
+    margin: auto;
     display: flex;
     justify-content: center;
-    gap: 20px;
+    align-items: center;
+    gap: 25px;
+
+    border-bottom: 2px solid #a855f7;
 }
 
-.mbe {
-    color:blue;
+.button1 {
+    background-color: #6116a7;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.button2 {
+    background-color: #6116a7;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.button3 {
+    background-color: #6116a7;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.textos1 {
+    display: flex;
+    color: rgb(34, 70, 70);
     text-align: center;
+}
+
+.sempre1 {
+    text-align: center;
+    background-color: #422d57;
+    border-radius: 10px;
+    color: aliceblue;
 }
 
 .cardapio {
-    background-image: url(cardapio.png);
-    width: 100%;
-    display: flex;
-    min-height: 100vh;
-    justify-content: center;
-    align-items: center;
     margin: 0;
-}
-
-.imgcardapio {
-    width: 50px;
-    gap: 20px;
-    display: flex;
-    justify-content: center;
+    min-height: 100vh;
+    background:
+    radial-gradient(
+        circle at top left,
+        #b700ff,
+        transparent 65%
+    ),
+    linear-gradient(
+        135deg,
+        #08000f,
+        #210044,
+        #68157c
+    );
 }
 
 .pequena {
-    width: 100px;
-    border-radius: 10px;
+    width: 90px;
+    border-radius: 8px;
+    border-color: aqua;
 }
 
 .media {
-    width: 100px;
-    border-radius: 10px;
+    width: 90px;
+    border-radius: 8px;
+    border-color: aqua;
 }
 
 .grande {
-    width: 100px;
-    border-radius: 10px;
-}
-.instagram {
-    margin-top: 15px;
-    border-radius: 10px;
-    color: blueviolet;
-    display: flex;
-    justify-content: center;
-}
-
-.sobrepag3 {
-    background-color: aqua;
-}
-
-.insta {
-    border-radius: 10px;
+    width: 90px;
+    border-radius: 8px;
     border-color: aqua;
-    color: blueviolet;
+}
+
+.imagems2 {
+    color: aqua;
+    display: block;
+    margin: auto;
+    display: flex;
+    gap: 50px;
+}
+
+.textos-buttons {
+    text-align: center;
     display: block;
     margin: auto;
 }
 
-.buttonsss {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-
-    position: absolute;
-    top: 20px;
+.inta {
+     background-color: #6116a7;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
 }
 
-.buttonssss {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
+.sobre {
+    margin: 0;
+    min-height: 100vh;
+    background:
+    radial-gradient(
+        circle at top left,
+        #ffffff,
+        transparent 65%
+    ),
+    linear-gradient(
+        135deg,
+        #250046,
+        #ffd000,
+        #5e5c12
+    );
+}
 
-    position: absolute;
-    top: 20px;
-    left: 0;
-    width: 100%;
+.isnta {
+    background-color: #e60adb;
+    color: rgb(1, 1, 2);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    display: block;
+    margin: auto;
 }
